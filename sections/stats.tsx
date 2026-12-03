@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import CountUp from "@/components/count-number";
+import { SellRentTab } from "@/components/sell-rent-tab";
 
 export function Stats() {
     return (
@@ -45,6 +46,8 @@ export function Stats() {
                     Explore Properties
                 </motion.button>
             </div>
+
+            <SellRentTab />
 
             <div className="flex max-lg:flex-col max-lg:gap-10 justify-between max-w-4xl mt-16 md:mt-20">
                 <div className="flex flex-col justify-center">

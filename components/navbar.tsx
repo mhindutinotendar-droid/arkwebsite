@@ -2,10 +2,17 @@
 
 import Image from "next/image";
 import React, { useState, useEffect } from "react";
+import { OPEN_SELL_RENT_EVENT } from "@/components/sell-rent-tab";
 
 export function Navbar() {
     const [mobileOpen, setMobileOpen] = React.useState(false);
     const [scrolled, setScrolled] = useState(false);
+
+    const handleSell = (e: React.MouseEvent<HTMLAnchorElement>) => {
+        e.preventDefault();
+        setMobileOpen(false);
+        window.dispatchEvent(new Event(OPEN_SELL_RENT_EVENT));
+    };
 
     useEffect(() => {
         const handleScroll = () => {
@@ -27,7 +34,7 @@ export function Navbar() {
                         <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Home</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Buy</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Rent</a>
-                <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Sell</a>
+                <a href="#" onClick={handleSell} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Sell</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Services</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-[#B51A22] hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Contact</a>   </div>
 
@@ -49,7 +56,7 @@ export function Navbar() {
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Home</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Buy</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Rent</a>
-                <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Sell</a>
+                <a href="#" onClick={handleSell} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Sell</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Services</a>
                 <a href="#" onClick={() => { setMobileOpen(false) }} className={`transition-colors duration-500 ${scrolled ? "text-zinc-800 hover:text-zinc-600" : "text-white hover:text-white/90"}`}>Contact</a>
 

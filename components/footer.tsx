@@ -1,8 +1,19 @@
 "use client";
 
+import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 
 export function Footer() {
+    const [email, setEmail] = useState("");
+    const [subscribed, setSubscribed] = useState(false);
+
+    const handleSubscribe = (e: FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        // No backend yet — just capture the email locally for now
+        setSubscribed(true);
+        setEmail("");
+    };
+
     return (
         <footer className="bg-zinc-900 text-white pt-16 pb-8 mt-32 px-4 md:px-16 lg:px-24 xl:px-32 w-full overflow-hidden">
             <div className="max-w-7xl mx-auto relative z-10">
@@ -11,8 +22,24 @@ export function Footer() {
                     {/* Left Brand Details */}
                     <div className="lg:col-span-7 flex flex-col items-start gap-6">
                         <a href="#" className="select-none">
-                            <img src="logo.svg" alt="ark" />
+                  
+
+                <div className="flex items-center gap-4">
+    <div className="transition-all duration-500 ease-in-out hover:-translate-y-2 hover:scale-110 hover:drop-shadow-xl">
+        <img src="/arklogo.jpg" alt="Ark Logo" width={100} height={100} />
+    </div>
+
+    <div className="transition-all duration-500 ease-in-out hover:-translate-y-2 hover:scale-110 hover:drop-shadow-xl">
+        <img src="/BexDefence_logo.jpg" alt="Ark Logo" width={100} height={100} />
+    </div>
+</div>
+
+
                         </a>
+
+
+                   
+
                         <p className="text-zinc-300 text-sm/5.5 max-w-md">
                             Management | Valuation |  Sales | Consultancy 
                            
@@ -29,7 +56,36 @@ export function Footer() {
                     </div>
 
                     {/* Right Link Columns */}
-                    <div className="lg:col-span-5 flex justify-between gap-8 flex-wrap">
+                    <div className="lg:col-span-5 flex flex-col gap-10">
+
+                        {/* Newsletter Subscribe */}
+                        <div className="flex flex-col gap-3">
+                            <span className="text-white">Subscribe to our newsletter</span>
+                            <p className="text-xs text-zinc-400 max-w-sm">
+                                Get the latest property listings and updates sent straight to your inbox.
+                            </p>
+                            <form onSubmit={handleSubscribe} className="flex items-center gap-2 w-full max-w-sm">
+                                <input
+                                    type="email"
+                                    required
+                                    value={email}
+                                    onChange={(e) => setEmail(e.target.value)}
+                                    placeholder="Enter your email"
+                                    className="flex-1 rounded-md bg-zinc-800 border border-zinc-700 px-3 py-2 text-xs text-white placeholder:text-zinc-500 outline-none focus:border-zinc-500 transition-colors"
+                                />
+                                <button
+                                    type="submit"
+                                    className="rounded-md bg-white px-4 py-2 text-xs font-medium text-zinc-900 hover:bg-zinc-200 transition-colors cursor-pointer"
+                                >
+                                    Subscribe
+                                </button>
+                            </form>
+                            {subscribed && (
+                                <p className="text-xs text-emerald-400">Thanks for subscribing!</p>
+                            )}
+                        </div>
+
+                        <div className="flex justify-between gap-8 flex-wrap">
                         {/* Explore */}
                         <div className="flex flex-col gap-5">
                             <span className="text-white">Explore</span>
@@ -50,30 +106,16 @@ export function Footer() {
                                 >
                                     Properties
                                 </motion.a>
+                               
                                 <motion.a href="#" className="hover:text-white transition-colors duration-200" 
                                     initial={{ y: 50, opacity: 0 }}
                                     whileInView={{ y: 0, opacity: 1 }}
                                     viewport={{ once: true }}
                                     transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                                 >
-                                    Neighborhoods
+                                    Schedule a Call
                                 </motion.a>
-                                <motion.a href="#" className="hover:text-white transition-colors duration-200" 
-                                    initial={{ y: 50, opacity: 0 }}
-                                    whileInView={{ y: 0, opacity: 1 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
-                                >
-                                    Agents
-                                </motion.a>
-                                <motion.a href="#" className="hover:text-white transition-colors duration-200" 
-                                    initial={{ y: 50, opacity: 0 }}
-                                    whileInView={{ y: 0, opacity: 1 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
-                                >
-                                    Reviews
-                                </motion.a>
+                               
                             </div>
                         </div>
 
@@ -145,6 +187,7 @@ export function Footer() {
                                     Careers
                                 </motion.a>
                             </div>
+                        </div>
                         </div>
 
                     </div>
