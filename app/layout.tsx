@@ -18,8 +18,8 @@ const urbanist = Urbanist({
 });
 
 export const metadata: Metadata = {
-  title: "estate - PrebuiltUI",
-  description: "Helping families find their dream homes. Discover exceptional properties, expert advice, and a seamless buying or selling experience tailored to your goals.",
+  title: "Ark Properties | Management | Valuation | Sales | Consultancy",
+  description: "Ark Properties delivers expert property management, valuation, sales, and consultancy services to help you buy, sell, rent, and invest with confidence.",
 };
 
 export default function RootLayout({

@@ -1,7 +1,6 @@
 
 "use client";
 
-import { HomeIcon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 
@@ -73,8 +72,8 @@ export function HeroSection() {
                     viewport={{ once: true }}
                     transition={{ delay: 0.2 }}
                 >
-                    <HomeIcon size={16} />
-                    <p>Management | Valuation | Sales | Consultancy</p>
+                    
+                    <p>Management | Valuation | Sales </p>
                 </motion.div>
 
                 {/* Animated Heading and Description */}
@@ -111,14 +110,14 @@ export function HeroSection() {
                     </button>
 
                     <button className="border border-slate-200 text-zinc-50 px-5 py-2.5 rounded-md text-sm font-medium cursor-pointer transition group">
-                        <div className="relative overflow-hidden">
+                        <a href="https://calendly.com/mhindutinotendar/30min"><div className="relative overflow-hidden">
                             <span className="block transition-transform duration-200 group-hover:-translate-y-full">
                                 Talk to An Agent
                             </span>
                             <span className="absolute top-0 left-0 block transition-transform duration-200 group-hover:translate-y-0 translate-y-full">
-                                Book a Call
+                                Schedule a Call
                             </span>
-                        </div>
+                        </div></a>
                     </button>
                 </motion.div>
 

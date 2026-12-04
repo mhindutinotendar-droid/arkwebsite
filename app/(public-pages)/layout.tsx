@@ -4,10 +4,10 @@ import { Navbar } from '@/components/navbar';
 import LenisScroll from '@/components/lenis-scroll';
 
 export const metadata = {
-    title: 'estate - PrebuiltUI',
-    description: 'estate is a real estate website template.',
+    title: 'Ark Properties | Management | Valuation | Sales | Consultancy',
+    description: 'Ark Properties delivers expert property management, valuation, sales, and consultancy services to help you buy, sell, rent, and invest with confidence.',
     appleWebApp: {
-        title: 'estate - PrebuiltUI',
+        title: 'Ark Properties',
     },
 };
 
