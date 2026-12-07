@@ -51,41 +51,47 @@ export interface TestimonialItem {
 export const testimonialsCol1: TestimonialItem[] = [
     {
         name: "Michael Anderson",
-        location: "Austin, Texas",
-        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
         text: "The entire buying process was seamless. We found our dream home faster than expected."
     },
     {
         name: "Sarah Thompson",
-        location: "Miami, Florida",
-        avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
         text: "Professional, responsive, and incredibly knowledgeable. They helped us secure the perfect waterfront property."
     },
     {
         name: "Emma Rodriguez",
-        location: "Barcelona, Spain",
-        avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
         text: "From property tours to closing, everything was handled professionally. I couldn't have asked for experience."
+    },
+    {
+        name: "Moyo Snr Balo Timothy",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
+        text: "They respond quickly and come across as true professionals."
     }
 ];
 
 export const testimonialsCol2: TestimonialItem[] = [
     {
         name: "David Wilson",
-        location: "Chicago, Illinois",
-        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",          
+        avatar: "/assets/arklogo.jpg",
         text: "Their local market expertise made all the difference. We sold our home above asking price within days."
     },
     {
         name: "Daniel Kim",
-        location: "Seoul, South Korea",
-        avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
         text: "From property tours to closing, everything was handled professionally. I couldn't have asked for experience."
     },
     {
         name: "James Parker",
-        location: "Denver, Colorado",
-        avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fit=crop&w=120&h=120&q=80",
+        location: "Belvedere, Harare",
+        avatar: "/assets/arklogo.jpg",
         text: "As a first-time homebuyer, I felt supported throughout the entire journey. Highly recommended."
     }
 ];

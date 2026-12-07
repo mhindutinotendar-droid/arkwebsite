@@ -65,7 +65,7 @@ export function Testimonials() {
                         viewport={{ once: true }}
                         transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                     >
-                        Honest words from clients who trusted us with their space.
+                        Words from clients who trusted us with their space.
                     </motion.p>
 
 <motion.p></motion.p>
